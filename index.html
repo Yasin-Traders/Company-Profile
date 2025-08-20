@@ -1,0 +1,50 @@
+<html>
+<head>
+  <title>Yasin Traders</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin:0;
+      background:#fff;
+    }
+    img {
+      max-width:100%;
+      height:auto;
+      display:block;
+      margin:0 auto;
+    }
+  </style>
+</head>
+<body>
+  <!-- Responsive Image -->
+  <img src="images/main.png" alt="Yasin Traders">
+
+  <script>
+    // Disable right click
+    document.addEventListener("contextmenu", function(e){
+      e.preventDefault();
+    });
+
+    // Disable common shortcut keys
+    document.addEventListener("keydown", function(e) {
+      // F12
+      if (e.keyCode == 123) {
+        e.preventDefault();
+      }
+      // Ctrl+Shift+I
+      if (e.ctrlKey && e.shiftKey && e.keyCode == 73) {
+        e.preventDefault();
+      }
+      // Ctrl+U
+      if (e.ctrlKey && e.keyCode == 85) {
+        e.preventDefault();
+      }
+      // Ctrl+S
+      if (e.ctrlKey && e.keyCode == 83) {
+        e.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>
